@@ -1,0 +1,133 @@
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\appsettings.Development.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\appsettings.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.staticwebassets.endpoints.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.exe
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.deps.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.runtimeconfig.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.pdb
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.AssemblyReference.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfoInputs.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfo.cs
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.CoreCompileInputs.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cs
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\scopedcss\bundle\PracticaAPI_03.styles.css
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.development.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\swae.build.ex.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\Practica.4857B589.Up2Date
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\refint\PracticaAPI_03.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.pdb
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.genruntimeconfig.cache
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\ref\PracticaAPI_03.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\MySqlConnector.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\NetTopologySuite.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.NetTopologySuite.dll
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\EFCoreMySqlNetTopologySuite.cs
+D:\Dario\Dropbox\SENA\2026\Trim02\ADSO - 31 - Numero de Ficha 3173467\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.staticwebassets.endpoints.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\appsettings.Development.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\appsettings.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.exe
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.deps.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.runtimeconfig.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.pdb
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\MySqlConnector.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\NetTopologySuite.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.NetTopologySuite.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.AssemblyReference.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.GeneratedMSBuildEditorConfig.editorconfig
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfoInputs.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfo.cs
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.CoreCompileInputs.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cs
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\EFCoreMySqlNetTopologySuite.cs
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\scopedcss\bundle\PracticaAPI_03.styles.css
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.development.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\swae.build.ex.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\Practica.4857B589.Up2Date
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\refint\PracticaAPI_03.dll
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.pdb
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.genruntimeconfig.cache
+C:\laragon\www\PracticaAPI_03_v2\PracticaAPI_03\obj\Debug\net10.0\ref\PracticaAPI_03.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\appsettings.Development.json
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\appsettings.json
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.staticwebassets.endpoints.json
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.exe
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.deps.json
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.runtimeconfig.json
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\PracticaAPI_03.pdb
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\MySqlConnector.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\NetTopologySuite.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.NetTopologySuite.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.AssemblyReference.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.GeneratedMSBuildEditorConfig.editorconfig
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfoInputs.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.AssemblyInfo.cs
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.csproj.CoreCompileInputs.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cs
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.MvcApplicationPartsAssemblyInfo.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\EFCoreMySqlNetTopologySuite.cs
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\scopedcss\bundle\PracticaAPI_03.styles.css
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.development.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\swae.build.ex.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\Practica.4857B589.Up2Date
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\refint\PracticaAPI_03.dll
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.pdb
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\PracticaAPI_03.genruntimeconfig.cache
+C:\laragon\www\Taller 1\PracticaAPI_03\obj\Debug\net10.0\ref\PracticaAPI_03.dll
